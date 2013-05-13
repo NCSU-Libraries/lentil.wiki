@@ -1,1 +1,1 @@
-Welcome to the lentil wiki! Please feel free to add any content you think could be useful to other lentil users. For now, please see some [example lentil projects](Example-Projects).
+Welcome to the lentil wiki! Please feel free to add any content you think could be useful to other lentil users. For now, please see some [example lentil projects](https://github.com/NCSU-Libraries/lentil/wiki/Example-projects).
