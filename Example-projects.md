@@ -8,3 +8,5 @@ This project is a collaboration between Digital Library Initiatives, External Re
 - [Project page](http://www.lib.ncsu.edu/dli/projects/MHL)
 - [ACRL TechConnect post](http://acrl.ala.org/techconnect/?p=3174)
 
+#### [Docker-ized lentil](https://index.docker.io/u/jbfink/lentil2/)
+Docker users may want to take a look at this example of a docker image for a lentil-based application created by John Fink.
